@@ -1,0 +1,25 @@
+services:
+  db_lab:
+    image: postgres:15-alpine
+    container_name: lab_postgres
+    environment:
+      POSTGRES_USER: admin_lab
+      POSTGRES_PASSWORD: password_lab
+      POSTGRES_DB: lab_db
+    ports:
+      - "5450:5432" 
+    volumes:
+      - postgres_lab_data:/var/lib/postgresql/data
+
+  api_lab:
+    build: .
+    container_name: lab_fastapi
+    ports:
+      - "8050:8000"
+    environment:
+      - DATABASE_URL=postgresql://admin_lab:password_lab@db_lab:5432/lab_db
+    depends_on:
+      - db_lab
+
+volumes:
+  postgres_lab_data:

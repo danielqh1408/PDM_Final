@@ -1,0 +1,68 @@
+# ==========================================
+# SISTEMA OPERATIVO Y HERRAMIENTAS
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# BACKEND (PYTHON / FASTAPI / DOCKER)
+# ==========================================
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+.env
+
+# Base de datos local (por si mapeaste volumen a carpeta)
+postgres_data/
+*.sqlite3
+
+# Logs
+*.log
+
+# ==========================================
+# FRONTEND (FLUTTER / DART)
+# ==========================================
+# Directorios de compilación y dependencias
+**/build/
+**/.dart_tool/
+**.packages
+**.flutter-plugins
+**.flutter-plugins-dependencies
+**.pub-cache/
+**.pub/
+**/.fvm/
+
+# iOS (Si llegaste a compilar en Xcode)
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+
+# Android (Keystores y binarios)
+**/android/key.properties
+**/*.jks
+**/*.keystore
+**/android/app/src/main/res/mipmap-*/
