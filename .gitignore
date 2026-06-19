@@ -65,4 +65,3 @@ postgres_data/
 **/android/key.properties
 **/*.jks
 **/*.keystore
-**/android/app/src/main/res/mipmap-*/
